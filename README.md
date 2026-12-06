@@ -54,9 +54,8 @@ Dual VLESS Reality · XHTTP · Hysteria2
 
 ## Как подключиться
 
-1. Открой бота [@IsoraVPN_bot](https://t.me/IsoraVPN_bot) и нажми «Получить пробный период».
-2. Скопируй ссылку подписки.
-3. Вставь её в Happ, sing-box или v2rayN — и всё. На Windows и Linux проще скачать наш клиент и войти через Telegram: вставлять ничего не нужно.
+1. На **Android, Windows и Linux** скачай наш клиент ISORA и войди через Telegram в один клик — ничего копировать и настраивать не нужно. Без регистрации сразу доступен гостевой тест на 15 дней.
+2. На **iPhone / macOS** (или если привычнее сторонний клиент) открой [@IsoraVPN_bot](https://t.me/IsoraVPN_bot), забери ключ и добавь его в **Happ** или **INCY**.
 
 Инструкции по шагам для каждой платформы: [isora-vpn.online](https://isora-vpn.online/#app).
 
@@ -64,13 +63,20 @@ Dual VLESS Reality · XHTTP · Hysteria2
 
 | Платформа | Приложение | Статус |
 |---|---|---|
-| **Windows 10 / 11** | Наш клиент ISORA (.exe) | Готов, версия 1.0.23 |
-| **Linux** | Наш клиент ISORA (.deb) | Готов, версия 1.0.3 |
-| **iOS / iPadOS** | Happ | Работает |
-| **Android** | Happ, v2rayNG, sing-box | Работает |
-| **macOS** | Happ Desktop, sing-box | Работает |
+| **Android 7 — 16** | Наш клиент ISORA (.apk) · или Happ / INCY | Готов, версия 2.1.2 |
+| **Windows 10 / 11** | Наш клиент ISORA (.exe) · или Happ / INCY | Готов, версия 1.0.26 |
+| **Linux** | Наш клиент ISORA (.deb) · или Happ / INCY | Готов, версия 1.0.4 |
+| **iOS / iPadOS** | Happ, INCY | Работает |
+| **macOS** | Happ Desktop, INCY | Работает |
 
-Нативное приложение для Android в разработке — публичного релиза пока нет. Как только будет готово, появится здесь.
+### Android
+
+Скачай единый `.apk` напрямую с нашего сервера: [ISORA-VPN.apk](https://isora-vpn.online/api/download/android) (подходит для любых смартфонов Android 7–16).
+
+1. Установи `.apk` (если телефон попросит разрешение на установку — нажми «Разрешить»).
+2. Открой ISORA и нажми «Войти через Telegram» или «15 дней бесплатно (без входа)».
+3. На главной выбери страну свайпом и нажми «Подключиться». Банки РФ, Госуслуги и маркетплейсы уже идут напрямую, обновления приходят прямо с нашего сервера.
+4. Если хочешь использовать сторонний клиент — добавь ту же подписку из бота в [Happ](https://github.com/Happ-proxy/happ-android/releases/latest/download/Happ.apk) или [INCY](https://play.google.com/store/apps/details?id=llc.itdev.incy).
 
 ### Windows
 
