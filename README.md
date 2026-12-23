@@ -64,8 +64,8 @@ Dual VLESS Reality · XHTTP · Hysteria2
 | Платформа | Приложение | Статус |
 |---|---|---|
 | **Android 7 — 16** | Наш клиент ISORA (.apk) · или Happ / INCY | Готов, версия 2.1.3 |
-| **Windows 10 / 11** | Наш клиент ISORA (.exe) · или Happ / INCY | Готов, версия 1.0.28 |
-| **Linux** | Наш клиент ISORA (.deb) · или Happ / INCY | Готов, версия 1.0.4 |
+| **Windows 10 / 11** | Наш клиент ISORA (.exe) · или Happ / INCY | Готов, версия 1.0.30 |
+| **Linux** | Наш клиент ISORA (.deb) · или Happ / INCY | Готов, версия 1.0.30 |
 | **iOS / iPadOS** | Happ, INCY | Работает |
 | **macOS** | Happ Desktop, INCY | Работает |
 
@@ -93,7 +93,7 @@ Dual VLESS Reality · XHTTP · Hysteria2
 Скачай пакет со [страницы релиза](https://github.com/ralmi-sys/isora-vpn/releases/latest) или одной командой:
 
 ```bash
-curl -fL https://github.com/ralmi-sys/isora-vpn/releases/download/v1.0.3/isora-vpn_1.0.3_amd64.deb -o isora-vpn.deb
+curl -fL https://isora-vpn.online/api/download/linux -o isora-vpn.deb
 sudo apt install -y ./isora-vpn.deb
 ```
 
