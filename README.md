@@ -64,8 +64,8 @@ Dual VLESS Reality · XHTTP · Hysteria2
 | Платформа | Приложение | Статус |
 |---|---|---|
 | **Android 7 — 16** | Наш клиент ISORA (.apk) · или Happ / INCY | Готов, версия 2.1.3 |
-| **Windows 10 / 11** | Наш клиент ISORA (.exe) · или Happ / INCY | Готов, версия 1.0.30 |
-| **Linux** | Наш клиент ISORA (.deb) · или Happ / INCY | Готов, версия 1.0.30 |
+| **Windows 10 / 11** | Наш клиент ISORA (.exe) · или Happ / INCY | Готов, версия 1.0.31 |
+| **Linux** | Наш клиент ISORA (.deb) · или Happ / INCY | Готов, версия 1.0.31 |
 | **iOS / iPadOS** | Happ, INCY | Работает |
 | **macOS** | Happ Desktop, INCY | Работает |
 
